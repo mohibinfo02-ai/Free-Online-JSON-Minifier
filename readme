@@ -1,0 +1,11 @@
+# Free Online JSON Minifier
+
+Compress and minify JSON data directly in your browser with [Minify Json](https://minify-json.netlify.app/).
+
+## What It Does
+- Removes extra spaces, indentation, and line breaks from JSON payloads
+- Prepares compact bodies for API requests, webhooks, and config files
+- Runs client-side with no sign-up required
+
+## Live Tool
+- Web utility: https://minify-json.netlify.app/
